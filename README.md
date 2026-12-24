@@ -8,7 +8,7 @@ Hebrew-language recitation slides for Probability for Computer Science, prepared
 | --- | --- | --- |
 | 1 | Basic definitions, combinatorics, series and exercises | [PDF](probability_Recitation_1.pdf) |
 | 2 | Probability foundations, sample spaces, disjointness and independence | [PDF](Probability_Recitation_2.pdf) |
-| 3 | Conditional probability, chain rule, Bayes' formula and total probability | [PDF](Probability_Recitation_3_2.pdf) |
+| 3 | Conditional probability, chain rule, Bayes' formula and total probability | [PDF](Probability_Recitation_3.pdf) |
 | 4 | Random variables, expectation, indicators and independence | [PDF](Probability_Recitation_4.pdf) |
 | 5 | Tail formula, variance, discrete distributions and conditional expectation | [PDF](Probability_Recitation_5.pdf) |
 | 6 | Joint distributions, covariance, correlation and continuous distributions | [PDF](Probability_Recitation_6.pdf) |
