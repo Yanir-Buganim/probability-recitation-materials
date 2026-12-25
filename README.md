@@ -2,6 +2,8 @@
 
 Hebrew-language recitation slides for Probability for Computer Science, prepared by Yanir Buganim as a Probability Teaching Assistant at the University of Haifa. The materials support students with definitions, worked examples and exercises.
 
+Based on original recitation materials by Sharon Rotgaizer.
+
 ## Recitations
 
 | Recitation | Topics | PDF |
