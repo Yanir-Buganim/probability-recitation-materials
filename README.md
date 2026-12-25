@@ -16,7 +16,7 @@ Hebrew-language recitation slides for Probability for Computer Science, prepared
 | 8 | Random-variable transformations, normal distribution and central limit theorem | [PDF](Probability_Recitation_8.pdf) |
 | 9 | Union bound, probability inequalities and law of large numbers | [PDF](Probability_Recitation_9.pdf) |
 
-Recitation 8, page 19: Galton-board image from [Probability Demonstration: the Galton Board](https://www.youtube.com/watch?v=TwctT3Ncm1w) by Shaosong Ou.
+Recitation 8, page 19: [Galton box photo](https://commons.wikimedia.org/wiki/File:Galton_box.jpg) by Matemateca (IME/USP)/Rodrigo Tetsuo Argenton, resized; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Using the materials
 
